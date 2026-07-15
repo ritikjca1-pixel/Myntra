@@ -1,0 +1,53 @@
+# Add one Myntra listing URL per line below.
+# Lines starting with # are comments and are ignored.
+# This file is re-read automatically every monitoring cycle, so you can
+# add/remove URLs while price_monitor.py is running without restarting it.
+
+# Example (uncomment and edit, or just add your own below):
+# https://www.myntra.com/men-tshirts?f=Brand:Nike
+
+
+#2 Men clothing between Rs. 1-100
+
+https://www.myntra.com/clothing?f=Gender%3Amen%2Cmen%20women&rf=Price%3A0.0_100.0_0.0%20TO%20100.0
+
+#3 Men clothing between Rs. 100-200 (90% off)
+
+https://www.myntra.com/clothing?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A90.0_100.0_90.0%20TO%20100.0%3A%3APrice%3A0.0_200.0_0.0%20TO%20200.0
+
+#4 Men White Formal Shirts between Rs. 0-600(80% off), Spread Collar, Solid.
+
+https://www.myntra.com/clothing?sort=price_asc&f=Categories%3AShirts%3A%3ACollar%3ASpread%20Collar%3A%3AColor%3AWhite_f2f2f2%3A%3AGender%3Amen%3A%3AOccasions%3AFormal%3A%3APatterns%3ASolid&rf=Discount%20Range%3A80.0_100.0_80.0%20TO%20100.0%3A%3APrice%3A000.0_600.0_000.0%20TO%20600.0
+
+#4  Men Formal Shirts between Rs. 0-200, spread color
+
+https://www.myntra.com/clothing?sort=price_asc&f=Categories%3AShirts%3A%3ACollar%3ASpread%20Collar%3A%3AColor%3AWhite_f2f2f2%3A%3AGender%3Amen%3A%3AOccasions%3AFormal&rf=Price%3A000.0_200.0_000.0%20TO%20200.0
+
+#5 Men Shirts (80% off) Rs. 100-200, spread color, cotton , long sleeves
+https://www.myntra.com/clothing?f=Collar%3ASpread+Collar%3A%3AFabrics%3ACotton%3A%3ACategories%3AShirts%3A%3AGender%3Amen%2Cmen+women%3A%3ASleeve+Length%3ALong+Sleeves&rf=Discount+Range%3A80.0_100.0_80.0+TO+100.0%3A%3APrice%3A100.0_200.0_100.0+TO+200.0&sort=price_asc
+
+#6  Big Brands Shirts (men) 80% off under Rs. 100-500
+
+https://www.myntra.com/shirts?f=Brand%3AAD%20By%20Arvind%2CAeropostale%2CAllen%20Solly%2CArrow%2CArrow%20Sport%2CBLUE%20ROBED%2CDressjet%2CEMTY%20FASHION%2CHeed%20Attentive%2CJohn%20Philips%2CJuniors%20by%20Babyshop%2CLibas%2CLolark%2CLounge%20Dreams%2CPantaloons%20Baby%2CProvogue%2CThe%20Lion%20and%20The%20Fish%2CUrban%20Scissors%2CUri%2CVashuqi%2CVastraa%20Fusion%2Cpell-mell&rf=Discount%20Range%3A80.0_100.0_80.0%20TO%20100.0%3A%3APrice%3A100.0_5000.0_100.0%20TO%205000.0
+
+#7 Kurta Sets over 90% off
+
+https://www.myntra.com/women-kurta-sets?f=Sleeve%20Length%3ALong%20Sleeves%2CShort%20Sleeves%2CThree-Quarter%20Sleeves&rf=Discount%20Range%3A85.0_100.0_85.0%20TO%20100.0%3A%3APrice%3A0.0_500.0_0.0%20TO%20500.0%3A%3ARating%3A4.0_5.0_4.0%20TO%205.0
+
+#8 Trousers and Jeans (90% off, upto 500)
+
+https://www.myntra.com/clothing?f=Categories%3AJeans%2CTrousers%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A90.0_100.0_90.0%20TO%20100.0%3A%3APrice%3A000.0_500.0_000.0%20TO%20500.0
+
+#9 Clothing over 91 % off
+
+https://www.myntra.com/clothing?rf=Discount%20Range%3A91.0_100.0_91.0%20TO%20100.0
+
+# 10 Men clothing - ONly Big Brands (85-100 % off)
+
+https://www.myntra.com/clothing?sort=price_asc&f=Brand%3AAD%20By%20Arvind%2CADIDAS%2CADIDAS%20Originals%2CAMUL%20COMFY%2CAeropostale%2CAjile%20by%20Pantaloons%2CAllen%20Cooper%2CAllen%20Solly%2CAllen%20Solly%20Sport%2CArrow%2CArrow%20New%20York%2CArrow%20Sport%2CBEARDO%2CBanana%20Club%2CBewakoof%2CBewakoof%20Plus%2CBlackberrys%2CCODE%20by%20Lifestyle%2CCalvin%20Klein%20Jeans%2CCalvin%20Klein%20Underwear%2CCampus%2CCantabil%2CDIXCY%20JOSH%2CDIXCY%20SCOTT%2CDior%2CDiwas%20by%20Manyavar%2CDixcy%20Scott%20Josh%2CDollar%2CDollar%20Bigboss%2CDollar%20Ultra%2CDuke%2CEnglish%20Navy%2CEthnix%20by%20Raymond%2CFCUK%2CFILA%2CFORCLAZ%20By%20Decathlon%2CFabindia%2CFlying%20Machine%2CForca%20by%20Lifestyle%2CForeign%20Culture%20By%20Fort%20Collins%2CGRITSTONES%2CH%26M%2CH%26M%20MOVE%2CHRX%20by%20Hrithik%20Roshan%2CHUE%20%26%20HIDE%2CHUGO%2CHancock%2CHarvard%2CHidesign%2CHouse%20of%20Pataudi%2CHugo%20Boss%2CJACOB%20LOUIS%2CJack%20%26%20Jones%2CJockey%2CJohn%20Philips%2CKINGDOM%20OF%20WHITE%2CLIMEROAD%2CLUX%20PARKER%2CLUX%20VENUS%2CLacoste%2CLee%2CLee%20Cooper%2CLevis%2CLondon%20Hills%2CLouis%20Philippe%2CLouis%20Philippe%20ATHPLAY%2CLouis%20Philippe%20Ath.Work%2CLouis%20Philippe%20Jeans%2CLouis%20Philippe%20Sport%2CLux%20Champion%2CLux%20Cottswool%2CLux%20Cozi%2CLuxure%20by%20Louis%20Philippe%2CMAFATLAL%2CMacroman%2CMajestic%20Man%2CManyavar%2CMarks%20%26%20Spencer%2CMonte%20Carlo%2CMufti%2CNOBERO%2CNautica%2CNew%20Balance%2CNike%2CNumero%20Uno%2CONN%2COff-White%2CPUMA%20Hoops%2CPUMA%20Motorsport%2CPark%20Avenue%2CParx%2CPeople%2CPepe%2CPepe%20Jeans%2CPeregrine%20by%20Pantaloons%2CPeter%20England%2CPeter%20England%20Casuals%2CPeter%20England%20Elite%2CPetrol%2CPuma%2CRaymond%2CRed%20Tape%2CReebok%2CRupa%2CRupa%20Frontline%2CRupa%20Hunk%2CRupa%20Jon%2CS%26N%20by%20Shantnu%20Nikhil%2CSCOTT%20INTERNATIONAL%2CSKULT%20by%20Shahid%20Kapoor%2CSleepZ%20by%20Raymond%2CSnitch%2CStory%40home%2CT.T.%2CTATTVA%2CThe%20Indian%20Garage%20Co%2CThe%20Indian%20Garage%20Co.%20X%20Luxe%2CThe%20North%20Face%2CThe%20Pant%20Project%2CThe%20Souled%20Store%2CThe%20Stripp%20%26%20Co%2CThomas%20Scott%2CTommy%20Hilfiger%2CTurtle%2CTwamev%2CU.S.%20Polo%20Assn.%2CU.S.%20Polo%20Assn.%20Denim%20Co.%2CU.S.%20Polo%20Assn.%20Tailored%2CUNDER%20ARMOUR%2CURBAN%20EAGLE%20by%20Pantaloons%2CUnderJeans%20by%20Spykar%2CUnited%20Colors%20of%20Benetton%2CVan%20Heusen%2CVan%20Heusen%20ACADEMY%2CVan%20Heusen%20Flex%2CVan%20Heusen%20Innerwear%2CVan%20Heusen%20Sport%2CVersace%2CVersace%20Jeans%20Couture%2CWROGN%2CWROGN%20X%20fwd%2CWildcraft%2CWoodland%2CWrangler%2CXYXX%2Cmax%2Cshreeram%3A%3AGender%3Amen%2Cmen%20women&rf=Discount%20Range%3A85.0_100.0_85.0%20TO%20100.0
+
+#1. Shirts (Men) (over 90% off)
+
+https://www.myntra.com/shirts?f=Gender%3Amen%2Cmen%20women&rf=Discount%20Range%3A90.0_100.0_90.0%20TO%20100.0%3A%3APrice%3A100.0_600.0_100.0%20TO%20600.0
+
+
